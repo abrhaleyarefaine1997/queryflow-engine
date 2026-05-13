@@ -8,9 +8,7 @@ QueryFlow Engine is a **hybrid query processing system** that simulates how a da
 # Architecture
 
 ![QueryFlow Engine Architecture](assets/architecture.png)
-
----
-
+![QueryFlow Engine Architecture](assets/architecture.png)
 # Features
 
 ## SQL Engine
@@ -34,8 +32,6 @@ QueryFlow Engine is a **hybrid query processing system** that simulates how a da
 - `/query` unified endpoint for SQL + metadata queries
 - Auto-generated Swagger docs at `/docs`
 
----
-
 # Run
 
 ```bash
@@ -48,7 +44,6 @@ Open:
 * [http://127.0.0.1:8000](http://127.0.0.1:8000)
 * [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
 
----
 
 # API
 
@@ -78,8 +73,6 @@ Returns system status of the QueryFlow Engine.
 }
 ```
 
----
-
 # Example Queries
 
 ## Metadata Queries
@@ -98,8 +91,6 @@ SELECT * FROM orders;
 SELECT name, city FROM customers WHERE age > 30;
 ```
 
----
-
 # Design Goal
 
 This project demonstrates a simplified database internals pipeline:
@@ -111,8 +102,6 @@ Inspired by:
 * PostgreSQL query engine design
 * Relational algebra systems
 * Cost-based optimizers
-
----
 
 # Project Structure
 
@@ -126,8 +115,6 @@ engine/     cost models
 storage/    datasets
 ```
 
----
-
 # Future Work
 
 * `/explain` query plan endpoint
@@ -137,7 +124,6 @@ storage/    datasets
 * Docker deployment
 * visual execution plan graph
 
----
 
 # Author
 
