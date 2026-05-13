@@ -1,4 +1,4 @@
-```md
+````md
 # QueryFlow Engine
 
 QueryFlow Engine is a **hybrid query processing system** that simulates how a database engine works internally. It combines a SQL execution engine, a metadata reasoning engine, and a cost-based optimizer, all exposed through a FastAPI backend.
@@ -6,29 +6,8 @@ QueryFlow Engine is a **hybrid query processing system** that simulates how a da
 ---
 
 # Architecture
-/Users/a1234/Downloads/ChatGPT Image May 14, 2026, 12_12_59 AM.png
-```
 
-Client
-│
-▼
-FastAPI API Layer
-│
-▼
-Orchestrator
-│
-├───────────────┬────────────────
-▼               ▼
-SQL Engine     Metadata Engine
-│               │
-▼               ▼
-SQL Optimizer   Metadata Optimizer
-│               │
-└───────┬───────┘
-▼
-Executor
-
-````
+![QueryFlow Engine Architecture](assets/architecture.png)
 
 ---
 
@@ -75,7 +54,7 @@ Open:
 
 ## GET /
 
-Returns system status
+Returns system status of the QueryFlow Engine.
 
 ## POST /query
 
@@ -103,7 +82,7 @@ Returns system status
 
 # Example Queries
 
-## Metadata
+## Metadata Queries
 
 ```
 check fd customer_id -> city
@@ -112,11 +91,11 @@ find duplicates customer_id
 check ind orders.customer_id ⊆ customers.customer_id
 ```
 
-## SQL
+## SQL Queries
 
 ```sql
-SELECT * FROM orders
-SELECT name, city FROM customers WHERE age > 30
+SELECT * FROM orders;
+SELECT name, city FROM customers WHERE age > 30;
 ```
 
 ---
@@ -151,14 +130,24 @@ storage/    datasets
 
 # Future Work
 
-* /explain query plan endpoint
-* /benchmark execution metrics
+* `/explain` query plan endpoint
+* `/benchmark` execution metrics
 * query caching layer
 * logging system
 * Docker deployment
 * visual execution plan graph
 
-```
-
 ---
+
+# Author
+
+**Abrhaley Arefaine Hailenchael**
+
+MSc, Warsaw University of Technology
+Machine Learning • Data Science • Data Engineering
+
+Email: [abrhaleyarefaine1997@gmail.com](mailto:abrhaleyarefaine1997@gmail.com)
+Portfolio: [https://abrhaleyarefaine1997.github.io](https://abrhaleyarefaine1997.github.io)
+
+```
 ```
